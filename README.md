@@ -4,6 +4,7 @@
 Founding Intern at **Kixar** · Consultant at **WorldQuant BRAIN** · Building AI workflows, web apps & quant alphas.
 
 - 🌐 **Portfolio:** [portfolio1-hazel-three.vercel.app](https://portfolio1-hazel-three.vercel.app/)
+- 💼 **LinkedIn:** [linkedin.com/in/atharav-balotra-5058a7336](https://www.linkedin.com/in/atharav-balotra-5058a7336/)
 - 🏆 **Hackathon:** Smart India Hackathon (SIH) 2026 — Suraag.ai (crossed three SIH levels)
 - 💼 **Currently:** Founding Intern @ Kixar (sports event hosting platform — organizing events including a planned Feb/Mar 2027 pickleball tournament, marathon & DJ night) · Approved consultant @ WorldQuant BRAIN (developing quantitative alpha strategies)
 
