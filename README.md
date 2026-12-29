@@ -1,4 +1,4 @@
-# Hi, I'm Atharav Balotra (`Athrav`)
+# Hi, I'm Atharav Balotra (`Atharav`)
 
 1st-year B.Tech AI/ML student (Batch of 2030) at **Newton School of Technology (ADYPU), Pune, Maharashtra**.
 Founding Intern at **Kixar** · Consultant at **WorldQuant BRAIN** · Building AI workflows, web apps & quant alphas.
